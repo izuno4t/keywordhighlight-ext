@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 34
+/svn/!svn/ver/8/trunk/locale/it-IT
+END
+about.dtd
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/5/trunk/locale/it-IT/about.dtd
+END
+keywordhighlight.dtd
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/5/trunk/locale/it-IT/keywordhighlight.dtd
+END
+optionmsg.properties
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/5/trunk/locale/it-IT/optionmsg.properties
+END
+keywordhighlightOption.dtd
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/8/trunk/locale/it-IT/keywordhighlightOption.dtd
+END
