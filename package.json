@@ -1,0 +1,12 @@
+{
+  "name": "keyword-highlight",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Keyword highlighting MailExtension for Thunderbird",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "check": "node scripts/check.mjs",
+    "test": "node --test",
+    "verify": "npm test && npm run check && npm run build && node scripts/verify-package.mjs"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "extensionName": { "message": "Keyword Highlight" },
+  "extensionDescription": { "message": "Evidenzia le parole chiave configurate nei messaggi visualizzati." },
+  "optionsTitle": { "message": "Impostazioni di Keyword Highlight" },
+  "optionsDescription": { "message": "Evidenzia i termini importanti quando visualizzi un messaggio." },
+  "enabledLabel": { "message": "Abilita l'evidenziazione delle parole chiave" },
+  "addStyleSet": { "message": "Aggiungi stile" },
+  "removeStyleSet": { "message": "Rimuovi" },
+  "styleSetTitle": { "message": "Stile $1" },
+  "keywordsLabel": { "message": "Parole chiave" },
+  "keywordsPlaceholder": { "message": "Separa le parole chiave con spazi o righe nuove" },
+  "foregroundLabel": { "message": "Colore del testo" },
+  "backgroundLabel": { "message": "Colore di sfondo" },
+  "fontScaleLabel": { "message": "Dimensione carattere (%)" },
+  "boldLabel": { "message": "Grassetto" },
+  "underlineLabel": { "message": "Sottolineato" },
+  "saveButton": { "message": "Salva" },
+  "savedStatus": { "message": "Salvato" },
+  "saveError": { "message": "Impossibile salvare le impostazioni." },
+  "loadError": { "message": "Impossibile caricare le impostazioni." }
+}

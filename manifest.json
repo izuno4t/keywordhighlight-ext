@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "description": "__MSG_extensionDescription__",
+  "version": "2.0.0",
+  "default_locale": "en",
+  "homepage_url": "https://github.com/izuno4t/keywordhighlight-ext",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{960fdb8e-78d3-49c2-aba4-745fbf88fe58}",
+      "strict_min_version": "128.0"
+    }
+  },
+  "background": {
+    "scripts": [
+      "src/settings.js",
+      "src/background.js"
+    ]
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": false
+  },
+  "permissions": [
+    "messagesRead",
+    "scripting",
+    "storage"
+  ]
+}

@@ -1,0 +1,110 @@
+/* SPDX-License-Identifier: MIT */
+
+:root {
+  color-scheme: light dark;
+  font: message-box;
+}
+
+body {
+  margin: 0;
+  color: CanvasText;
+  background: Canvas;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 54rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header p {
+  color: GrayText;
+}
+
+.enabled-setting {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 1.5rem 0;
+  font-weight: 600;
+}
+
+.style-set {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid color-mix(in srgb, CanvasText 25%, transparent);
+  border-radius: 0.5rem;
+}
+
+.style-set-header,
+.actions,
+.field-row,
+.check-row {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.style-set-header {
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.style-set-header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.field {
+  display: grid;
+  flex: 1;
+  gap: 0.35rem;
+  margin: 0.75rem 0;
+}
+
+textarea,
+input[type="number"] {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+textarea {
+  min-height: 4.5rem;
+  resize: vertical;
+}
+
+input[type="color"] {
+  width: 4rem;
+  height: 2.25rem;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  padding: 0.45rem 0.8rem;
+}
+
+.primary {
+  font-weight: 600;
+}
+
+.actions {
+  margin-top: 1.25rem;
+}
+
+#save-status {
+  color: GrayText;
+}
+
+@media (max-width: 36rem) {
+  .field-row,
+  .check-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "extensionName": { "message": "Keyword Highlight" },
+  "extensionDescription": { "message": "Highlight configured keywords in displayed messages." },
+  "optionsTitle": { "message": "Keyword Highlight settings" },
+  "optionsDescription": { "message": "Highlight important terms whenever you display a message." },
+  "enabledLabel": { "message": "Enable keyword highlighting" },
+  "addStyleSet": { "message": "Add style set" },
+  "removeStyleSet": { "message": "Remove" },
+  "styleSetTitle": { "message": "Style set $1" },
+  "keywordsLabel": { "message": "Keywords" },
+  "keywordsPlaceholder": { "message": "Separate keywords with spaces or new lines" },
+  "foregroundLabel": { "message": "Text color" },
+  "backgroundLabel": { "message": "Background color" },
+  "fontScaleLabel": { "message": "Font scale (%)" },
+  "boldLabel": { "message": "Bold" },
+  "underlineLabel": { "message": "Underline" },
+  "saveButton": { "message": "Save" },
+  "savedStatus": { "message": "Saved" },
+  "saveError": { "message": "Settings could not be saved." },
+  "loadError": { "message": "Settings could not be loaded." }
+}

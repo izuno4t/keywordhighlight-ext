@@ -2,17 +2,17 @@
 
 ## Project Structure & Module Organization
 
-This is a legacy Thunderbird extension using XUL overlays and JavaScript.
-`install.rdf` declares Thunderbird versions 1.5–7.0; do not assume compatibility
-with current Thunderbird releases.
+The active implementation is a dependency-free Manifest V3 Thunderbird
+MailExtension. Legacy version 1.04 files remain for reference but are excluded
+from modern packages.
 
-- `content/`: highlighting logic (`keywordhighlight.js`), options handling,
-  and XUL windows and overlays.
-- `locale/`: English, Japanese, and Italian DTD and properties resources.
-- `skin/`: options dialog CSS.
-- `defaults/preferences/`: initial extension preferences.
-- `chrome.manifest` and `install.rdf`: resource registration and metadata.
-- `docs/`: usage instructions and screenshots.
+- `src/`: settings logic, highlighting, background registration, and the
+  injected message script.
+- `options/`: HTML, CSS, and JavaScript for the preferences page.
+- `_locales/`: English, Japanese, and Italian WebExtension messages.
+- `test/`: Node.js unit and manifest tests.
+- `scripts/`: source checks and XPI packaging.
+- `content/`, `locale/`, `skin/`, and `defaults/`: legacy XUL implementation.
 
 Tracked `.svn/` directories are historical metadata; do not edit them.
 
@@ -20,39 +20,36 @@ Tracked `.svn/` directories are historical metadata; do not edit them.
 
 Run commands from the repository root:
 
-- `bash -n build.sh config_build.sh`: check shell syntax without packaging.
-- `bash build.sh`: package using `config_build.sh`, producing
-  `keywordhighlight.xpi`, `keywordhighlight.jar`, and the `files` inventory.
-- `unzip -l keywordhighlight.xpi`: inspect the resulting package contents.
-- `markdownlint-cli2 AGENTS.md`: validate this guide when installed locally.
+- `npm test`: run behavior and manifest tests with Node's test runner.
+- `npm run check`: check JavaScript syntax, JSON, and locale message keys.
+- `npm run build`: create `dist/keyword-highlight.xpi`.
+- `npm run verify`: run all checks and verify the packaged XPI contents.
+- `unzip -l dist/keyword-highlight.xpi`: inspect packaged files.
+- `markdownlint-cli2 README.md AGENTS.md`: validate Markdown.
 
-Packaging requires Bash, zip, and GNU-compatible utilities: the script uses
-`mkdir --parents`, `cp --parents`, and `sed -i -r`. Check tool availability
-before running it. The script deletes existing build outputs and `build/`;
-never store source files there. Keep generated artifacts out of commits.
+The build requires Bash and `zip`. Generated `dist/` content must not be
+committed.
 
 ## Coding Style & Naming Conventions
 
-Preserve the surrounding legacy JavaScript syntax and license headers.
-Indentation varies between tabs and two spaces; match the edited block and
-avoid unrelated formatting. Retain existing names such as
-`keywordhighlight_main`, `kh_optdata`, and `keywordhighlight.item.*` preferences.
-Keep XUL identifiers, JavaScript references, and localization keys aligned.
-No JavaScript formatter or linter is configured.
+Use modern JavaScript with two-space indentation, semicolons, double quotes,
+and descriptive camelCase names. Constants use `UPPER_SNAKE_CASE`. Keep
+functions focused and avoid dependencies unless the platform cannot provide
+the needed behavior. New files use `SPDX-License-Identifier: MIT`. Preserve
+legacy file headers when editing historical code.
 
 ## Testing Guidelines
 
-There is no automated test suite, test naming convention, or coverage target.
-For behavioral changes, install the XPI in a separate compatible Thunderbird
-profile and record the version tested. Check keyword matching, multiple color
-sets, bold/underline/font size, preference persistence, enable/disable, and
-message switching. Check affected locales and both embedded and standalone
-message windows. Use `docs/HowToUse.wiki` as the manual workflow reference.
+Use Node's built-in `node:test` framework. Name tests `*.test.js` and describe
+observable behavior. Cover normal, empty, duplicate, malformed, and boundary
+inputs for pure logic. Run `npm run verify` before completion. For message
+rendering or options changes, also load
+`manifest.json` temporarily in the supported Thunderbird version and record
+the version and scenarios checked.
 
 ## Commit & Pull Request Guidelines
 
-The short history uses plain imperative subjects, for example
-`Add initial implementation of Keyword Highlight extension`. Follow that style
-and keep commits focused. Pull requests should describe the problem and change,
-link relevant issues, list verification results and the Thunderbird version,
-and include screenshots for visible UI changes. State any untested behavior.
+Use plain imperative subjects, for example `Add current Thunderbird support`.
+Keep commits focused. Pull requests should describe the problem and resulting
+behavior, link relevant issues, list test and Thunderbird versions, and include
+screenshots for visible changes. State any behavior that was not tested live.

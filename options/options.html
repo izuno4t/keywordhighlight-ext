@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="optionsTitle">Keyword Highlight settings</title>
+    <link rel="stylesheet" href="options.css" />
+    <script defer src="../src/settings.js"></script>
+    <script defer src="options.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1 data-i18n="optionsTitle">Keyword Highlight settings</h1>
+        <p data-i18n="optionsDescription">
+          Highlight important terms whenever you display a message.
+        </p>
+      </header>
+
+      <form id="settings-form">
+        <label class="enabled-setting">
+          <input id="enabled" type="checkbox" />
+          <span data-i18n="enabledLabel">Enable keyword highlighting</span>
+        </label>
+
+        <section id="style-sets" aria-live="polite"></section>
+
+        <div class="actions">
+          <button id="add-style-set" type="button" data-i18n="addStyleSet">
+            Add style set
+          </button>
+          <button class="primary" type="submit" data-i18n="saveButton">
+            Save
+          </button>
+          <output id="save-status" role="status"></output>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

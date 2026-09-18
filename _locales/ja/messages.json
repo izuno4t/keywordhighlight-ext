@@ -1,0 +1,21 @@
+{
+  "extensionName": { "message": "Keyword Highlight" },
+  "extensionDescription": { "message": "表示中のメッセージ内で登録したキーワードを強調表示します。" },
+  "optionsTitle": { "message": "Keyword Highlight の設定" },
+  "optionsDescription": { "message": "メッセージを表示したときに重要な語句を強調表示します。" },
+  "enabledLabel": { "message": "キーワードの強調表示を有効にする" },
+  "addStyleSet": { "message": "スタイルを追加" },
+  "removeStyleSet": { "message": "削除" },
+  "styleSetTitle": { "message": "スタイル $1" },
+  "keywordsLabel": { "message": "キーワード" },
+  "keywordsPlaceholder": { "message": "キーワードを空白または改行で区切ります" },
+  "foregroundLabel": { "message": "文字色" },
+  "backgroundLabel": { "message": "背景色" },
+  "fontScaleLabel": { "message": "文字倍率（%）" },
+  "boldLabel": { "message": "太字" },
+  "underlineLabel": { "message": "下線" },
+  "saveButton": { "message": "保存" },
+  "savedStatus": { "message": "保存しました" },
+  "saveError": { "message": "設定を保存できませんでした。" },
+  "loadError": { "message": "設定を読み込めませんでした。" }
+}
